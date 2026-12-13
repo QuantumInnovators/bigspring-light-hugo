@@ -13,6 +13,7 @@ disableLanguages = ["de"
 ] # example: ["de"] for disable deutsch language. see https://gohugo.io/content-management/multilingual/
 hasCJKLanguage = true # If hasCJKLanguage true, auto-detect Chinese/Japanese/Korean Languages in the content.
 defaultContentLanguage = "zh"
+enableRobotsTXT = true
 
 ########################### Services #############################
 [services]
