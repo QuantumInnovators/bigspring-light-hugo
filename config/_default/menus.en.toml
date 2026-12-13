@@ -5,61 +5,60 @@ url = "/"
 weight = 1
 
 [[main]]
-name = "Blog"
-url = "/blog"
+name = "Services"
+url = "/#services"
 weight = 2
 
 [[main]]
-name = "Pricing"
-url = "/pricing"
+name = "Blog"
+url = "/blog/"
 weight = 3
 
 [[main]]
-name = "Contact"
-url = "/contact"
+name = "FAQ"
+url = "/faq/"
 weight = 4
 
 [[main]]
-name = "FAQ"
-url = "/faq"
+name = "Contact"
+url = "/contact/"
 weight = 5
 
-# footer menu left
+# footer menu left (Services)
 [[footer_left]]
-name = "About Us"
-url = "#"
-
-[[footer_left]]
-name = "Quick Start"
-url = "#"
+name = "Custom Software"
+url = "/services/custom-software-development/"
 
 [[footer_left]]
-name = "Pricing"
-url = "/pricing"
+name = "Web Applications"
+url = "/services/web-application-development/"
 
+[[footer_left]]
+name = "Enterprise Systems"
+url = "/services/enterprise-management-system/"
 
-# footer menu middle
+[[footer_left]]
+name = "Embedded Systems"
+url = "/services/embedded-application-development/"
+
+# footer menu middle (Resources)
 [[footer_middle]]
-name = "Pricing"
-url = "/pricing"
+name = "Blog"
+url = "/blog/"
 
 [[footer_middle]]
-name = "Platform"
-url = "#"
+name = "FAQ"
+url = "/faq/"
 
 [[footer_middle]]
-name = "Features"
-url = "#"
+name = "Contact"
+url = "/contact/"
 
-# footer menu right
+# footer menu right (Legal)
 [[footer_right]]
 name = "Privacy Policy"
-url = "/privacy-policy"
+url = "/privacy-policy/"
 
 [[footer_right]]
 name = "Terms & Conditions"
-url = "/terms-conditions"
-
-[[footer_right]]
-name = "FAQ"
-url = "/faq"
+url = "/terms-conditions/"

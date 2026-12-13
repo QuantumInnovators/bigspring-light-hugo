@@ -1,26 +1,18 @@
 ---
 title: "隐私政策"
 subtitle: ""
-# meta description
-description: "这是元描述"
+description: "Qivators 隐私政策，说明咨询信息与网站访问统计的处理方式。"
 draft: false
 ---
 
-##### 贡献者的责任
+##### 信息收集范围
+当您通过本网站联系表单或电子邮件向我们咨询项目合作时，我们仅收集您主动提供的联系方式与需求描述，用于沟通回复及项目评估。
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed 
+##### 信息使用原则
+我们仅将您提供的信息用于回应咨询、推进技术交流及保障网站稳定运行，不会向无关第三方出售或出租您的个人联系信息。
 
-pretium, aliquam sit. Praesent elementum magna amet, tincidunt eros, nibh in leo. Malesuada purus, lacus, at aliquam suspendisse tempus. Quis tempus amet, velit nascetur sollicitudin. At sollicitudin eget amet in. Eu velit nascetur sollicitudin erhdfvssfvrgss eget viverra nec elementum. Lacus, facilisis tristique lectus in.
+##### 统计与安全
+本网站仅使用基础安全防护与聚合访问统计以优化加载速度和可用性，不启用跨站广告追踪。
 
-##### 个人信息的收集
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
-
-##### 个人信息的保护
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. 
-
-Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat 
-
-##### 隐私政策变更
+##### 联系与变更
+如您希望查询、更正或删除曾提交的咨询联系信息，请发送邮件至 **qivators@proton.me**。

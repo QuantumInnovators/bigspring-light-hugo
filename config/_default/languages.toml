@@ -6,10 +6,10 @@ contentDir = "content/english"
 weight = 1
 [en.params]
 ########### footer content ##########
-footer_menu_left = "Company"
-footer_menu_middle = "Products"
-footer_menu_right = "Support"
-footer_content = "Lorem ipsum dolor sit amet, consectetur elit consjat tristique eget amet."
+footer_menu_left = "Services"
+footer_menu_middle = "Resources"
+footer_menu_right = "Legal"
+footer_content = "Qivators is an experienced software engineering team delivering custom software, web platforms, enterprise systems, and embedded solutions for global clients."
 
 
 ################################### Deutsch language #####################################
@@ -34,7 +34,7 @@ contentDir = "content/chinese"
 weight = 2
 [zh.params]
 ########### footer content ##########
-footer_menu_left = "公司"
-footer_menu_middle = "产品"
-footer_menu_right = "支持"
+footer_menu_left = "服务"
+footer_menu_middle = "资源"
+footer_menu_right = "条款"
 footer_content = "Qivators 是一家专注于提供高质量产品和服务的公司。我们致力于满足客户的需求，并提供卓越的客户服务。"

@@ -2,7 +2,7 @@
 title: "联系我们"
 subtitle: ""
 # meta description
-description: "这是元描述"
+description: "联系 Qivators 团队咨询定制软件开发、Web 应用、企业管理系统或嵌入式工程合作。"
 draft: false
 layout: "contact"
 ---

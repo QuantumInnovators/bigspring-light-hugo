@@ -1,26 +1,18 @@
 ---
 title: "服务条款"
 subtitle: ""
-# meta description
-description: "这是元描述"
+description: "Qivators 网站信息使用与合作条款说明。"
 draft: false
 ---
 
-##### 贡献者的责任
+##### 网站内容说明
+本网站展示的服务介绍、技术栈与案例内容仅作一般性信息参考，不构成具有法律约束力的商业要约。
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed 
+##### 项目合作约定
+具体软件交付范围、工期里程碑、知识产权归属、保密义务及售后运维标准，均以双方正式签署的项目合同或技术协议为准。
 
-pretium, aliquam sit. Praesent elementum magna amet, tincidunt eros, nibh in leo. Malesuada purus, lacus, at aliquam suspendisse tempus. Quis tempus amet, velit nascetur sollicitudin. At sollicitudin eget amet in. Eu velit nascetur sollicitudin erhdfvssfvrgss eget viverra nec elementum. Lacus, facilisis tristique lectus in.
+##### 知识产权
+除另有说明外，本网站原创文案、品牌标识及设计素材归 Qivators 所有；涉及的开源组件及第三方商标归各自权利人所有。
 
-##### 个人信息的收集
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
-
-##### 个人信息的保护
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. 
-
-Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat 
-
-##### 服务条款变更
+##### 联系方式
+如对本条款有任何疑问，请联系 **qivators@proton.me**。

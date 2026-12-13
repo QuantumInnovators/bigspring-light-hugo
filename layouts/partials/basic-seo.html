@@ -34,7 +34,7 @@
 <!-- multilingual SEO optimizations -->
 {{ if ne .Kind "404" }}
   {{ if .IsTranslated }}
-    {{ $xDefault := "https://qivators.com/en/" }}
+    {{ $xDefault := "https://qivators.com/" }}
     {{ range .AllTranslations }}
       <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
       {{ if eq .Lang "en" }}
@@ -44,7 +44,7 @@
     <link rel="alternate" hreflang="x-default" href="{{ $xDefault }}" />
   {{ else if .IsHome }}
     <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
-    <link rel="alternate" hreflang="x-default" href="https://qivators.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://qivators.com/" />
   {{ end }}
 {{ end }}
 

@@ -1,0 +1,12 @@
+# English promoted to root (/); redirect legacy /en/* URLs to /
+/en/ / 301
+/en/* /:splat 301
+
+# Preserve previously indexed Chinese-only blog URLs now under /zh/blog/
+/blog/context_engineering/* /zh/blog/context_engineering/:splat 301
+/blog/effective-context-engineering-for-ai-agents/* /zh/blog/effective-context-engineering-for-ai-agents/:splat 301
+/blog/ai-is-a-floor-raiser-not-a-ceiling-raiser/* /zh/blog/ai-is-a-floor-raiser-not-a-ceiling-raiser/:splat 301
+/blog/how-ai-agents-are-evolving-shopify-product-taxonomy/* /zh/blog/how-ai-agents-are-evolving-shopify-product-taxonomy/:splat 301
+/blog/how_to_code_with_ai_budget_or_free/* /zh/blog/how_to_code_with_ai_budget_or_free/:splat 301
+/blog/nano-banana-pro-dev/* /zh/blog/nano-banana-pro-dev/:splat 301
+/blog/why-mark-it-down/* /zh/blog/why-mark-it-down/:splat 301

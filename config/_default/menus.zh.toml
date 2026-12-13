@@ -5,60 +5,60 @@ url = "/"
 weight = 1
 
 [[main]]
-name = "博客"
-url = "/blog"
+name = "服务"
+url = "/#services"
 weight = 2
 
-# [[main]]
-# name = "价格"
-# url = "/pricing"
-# weight = 3
+[[main]]
+name = "博客"
+url = "/blog/"
+weight = 3
 
 [[main]]
-name = "联系我们"
-url = "/contact"
+name = "常见问题"
+url = "/faq/"
 weight = 4
 
 [[main]]
-name = "常见问题"
-url = "/faq"
+name = "联系我们"
+url = "/contact/"
 weight = 5
 
-# 页脚菜单左侧
+# 页脚菜单左侧（服务）
 [[footer_left]]
-name = "关于我们"
-url = "#"
+name = "定制软件开发"
+url = "/services/custom-software-development/"
 
 [[footer_left]]
-name = "快速开始"
-url = "#"
+name = "Web应用与门户"
+url = "/services/web-application-development/"
 
-# [[footer_left]]
-# name = "价格"
-# url = "/pricing"
+[[footer_left]]
+name = "企业管理系统"
+url = "/services/enterprise-management-system/"
 
-# # 页脚菜单中间
-# [[footer_middle]]
-# name = "价格"
-# url = "/pricing"
+[[footer_left]]
+name = "嵌入式应用开发"
+url = "/services/embedded-application-development/"
+
+# 页脚菜单中间（资源）
+[[footer_middle]]
+name = "博客"
+url = "/blog/"
 
 [[footer_middle]]
-name = "平台"
-url = "#"
+name = "常见问题"
+url = "/faq/"
 
 [[footer_middle]]
-name = "功能"
-url = "#"
+name = "联系我们"
+url = "/contact/"
 
-# 页脚菜单右侧
+# 页脚菜单右侧（条款）
 [[footer_right]]
 name = "隐私政策"
-url = "/privacy-policy"
+url = "/privacy-policy/"
 
 [[footer_right]]
 name = "服务条款"
-url = "/terms-conditions"
-
-[[footer_right]]
-name = "常见问题"
-url = "/faq"
+url = "/terms-conditions/"

@@ -1,168 +1,48 @@
 ---
-title: "Adversus is a web-based dialer and practical CRM solution"
-date: 2020-08-18T10:07:21+06:00
-# post image
+title: "Building a Full-Stack Aquatic DNA Analysis Platform"
+date: 2024-08-18T10:07:21+06:00
 image: "images/blog/post-1.jpg"
-# author
-author: "Awab Husameldin"
-# post type (regular/featured)
+author: "phil"
 type: "featured"
-# meta description
-description: "This is meta description"
-# post draft
+description: "Architecture and engineering lessons from building a Go-Gin, Vue, and Python bioinformatics DNA analysis system with BLAST integration."
 draft: false
 ---
 
-Heading example Here is example of hedings. You can use this heading by following markdownify rules.
+As bioinformatics becomes central to aquatic ecology research and applied monitoring, specialized analysis platforms are essential for handling large sequence datasets reliably. Our team designed and delivered an end-to-end aquatic DNA analysis system supporting user access control, asynchronous job orchestration, sequence alignment, and interactive result visualization.
 
-# Heading 1 
-## Heading 2 
-### Heading 3 
-#### Heading 4 
-##### Heading 5 
-###### Heading 6
+---
 
+## 1. Core Capabilities
 
-<hr>
+- **Authentication & Role-Based Access**: Account registration, login, and fine-grained permission boundaries to safeguard research datasets.
+- **Job Orchestration**: Users submit DNA analysis jobs while the backend automatically schedules, dispatches, and tracks execution state.
+- **Sequence & Species Analysis**: Integrated bioinformatics pipelines supporting sequence alignment, taxonomic identification, and functional annotation.
+- **BLAST Integration**: Built-in BLAST execution supporting large-scale sequence queries.
+- **Interactive Visualization & Export**: Results rendered as tables and charts with downloadable reports.
 
-##### Emphasis
+---
 
-Emphasis, aka italics, with *asterisks* or _underscores_.
+## 2. System Architecture
 
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
+We used a decoupled frontend/backend architecture:
 
-Combined emphasis with **asterisks and _underscores_**.
+- **Backend API**: Go (Gin) handling authentication, job submission, and orchestration APIs.
+- **Frontend**: Vue 3 + Element Plus delivering responsive dashboards and visualizations.
+- **Analysis Workers**: Python workers invoking bioinformatics algorithms and external tools such as BLAST.
+- **Databases**: MySQL/PostgreSQL for accounts, job metadata, and structured results.
+- **Message Queue**: RabbitMQ/Redis for asynchronous job dispatch and status updates.
 
-Strikethrough uses two tildes. ~~Scratch this.~~
+---
 
-<hr>
+## 3. Key Implementation Details
 
-##### Link
-[I'm an inline-style link](https://www.google.com)
+### 3.1 Security & Access Control
+JWT authentication paired with RBAC enforces authorization on every API endpoint, with extra verification on sensitive actions.
 
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+### 3.2 Asynchronous Task Pipeline
+Submitted jobs are persisted to the database and queued for Python workers. Once external tools complete, workers write results back and notify the UI via WebSocket or polling.
 
-[I'm a reference-style link][Arbitrary case-insensitive reference text]
-
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
-
-[You can use numbers for reference-style link definitions][1]
-
-Or leave it empty and use the [link text itself].
-
-URLs and URLs in angle brackets will automatically get turned into links. 
-http://www.example.com or <http://www.example.com> and sometimes 
-example.com (but not on Github, for example).
-
-Some text to show that the reference links can follow later.
-
-[arbitrary case-insensitive reference text]: https://www.themefisher.com
-[1]: https://gethugothemes.com
-[link text itself]: https://www.getjekyllthemes.com
-
-<hr>
-
-##### Paragraph
-
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nihil enim maxime corporis cumque totam aliquid nam sint inventore optio modi neque laborum officiis necessitatibus, facilis placeat pariatur! Voluptatem, sed harum pariatur adipisci voluptates voluptatum cumque, porro sint minima similique magni perferendis fuga! Optio vel ipsum excepturi tempore reiciendis id quidem? Vel in, doloribus debitis nesciunt fugit sequi magnam accusantium modi neque quis, vitae velit, pariatur harum autem a! Velit impedit atque maiores animi possimus asperiores natus repellendus excepturi sint architecto eligendi non, omnis nihil. Facilis, doloremque illum. Fugit optio laborum minus debitis natus illo perspiciatis corporis voluptatum rerum laboriosam.
-
-<hr>
-
-##### Ordered List
-
-1. List item
-2. List item
-3. List item
-4. List item
-5. List item
-
-<hr>
-
-##### Unordered List
-
-* List item
-* List item
-* List item
-* List item
-* List item
-
-<hr>
-
-##### Code and Syntax Highlighting
-
-Inline `code` has `back-ticks around` it.
-
-```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
- 
-```python
-s = "Python syntax highlighting"
-print s
-```
-
-<hr>
-
-##### Blockquote
-
-> This is a blockquote example.
-
-<hr>
-
-##### Inline HTML
-
-You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
-
-<dl>
-  <dt>Definition list</dt>
-  <dd>Is something people use sometimes.</dd>
-
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
-</dl>
-
-
-<hr>
-
-{{< notice "note" >}}This is a simple note{{</ notice >}}
-
-{{< notice "tip" >}}This is a simple note{{</ notice >}}
-
-{{< notice "info" >}}This is a simple note{{</ notice >}}
-
-{{< notice "warning" >}}This is a simple note{{</ notice >}}
-
-<hr>
-
-##### Tables
-
-Colons can be used to align columns.
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-There must be at least 3 dashes separating each header cell.
-The outer pipes (|) are optional, and you don't need to make the 
-raw Markdown line up prettily. You can also use inline Markdown.
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-
-<hr>
-
-##### Image
-
-{{< image src="images/blog/post-6.jpg" caption="an image caption" alt="alter-text" height="425" width="860" position="center" command="fit" option="q100" class="img-fluid" title="image title" >}}
-
-
-<hr>
-
-##### Youtube video
-
-{{< youtube ResipmZmpDU >}}
+### 3.3 Large-File & Concurrency Handling
+- **Chunked & Resumable Uploads**: Streaming backend processing avoids memory spikes on large FASTA/FASTQ files.
+- **Decoupled Tooling**: REST APIs and message queues isolate external bioinformatics binaries so algorithms can evolve independently.
+- **Priority Scheduling**: Worker pools and queue priorities maintain predictable throughput under concurrent workloads.

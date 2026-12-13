@@ -2,7 +2,7 @@
 title: "价格"
 subtitle: "您需要的一切，提供最佳服务"
 description: "您需要的一切，提供最佳服务"
-draft: false
+draft: true
 layout: "pricing"
 
 pricing_list:

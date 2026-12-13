@@ -1,168 +1,34 @@
 ---
-title: "Pump-up the team morale and celebrate the excellence"
-date: 2020-07-18T10:07:21+06:00
-# post image
+title: "Building an Interactive 3D Landscape Teaching System with Unity"
+date: 2024-06-10T10:00:00+08:00
 image: "images/blog/post-2.jpg"
-# author
-author: "Joseph Gonzalez"
-# post type (regular/featured)
+author: "Qivators"
 type: "regular"
-# meta description
-description: "This is meta description"
-# post draft
+description: "A Unity 3D desktop simulation system for landscape architecture education, featuring offline Windows packaging and guided virtual tours."
 draft: false
 ---
 
-Heading example Here is example of hedings. You can use this heading by following markdownify rules.
+Virtual reality and real-time 3D simulation open new ways to teach and present landscape architecture. Using Unity, we built an offline Windows 3D simulation system that lets students and visitors explore classical gardens interactively without complex setup.
 
-# Heading 1 
-## Heading 2 
-### Heading 3 
-#### Heading 4 
-##### Heading 5 
-###### Heading 6
+## Key Capabilities
 
+### 1. Offline One-Click Windows Installer
+Distributed as a standalone Windows `.exe` package, the application runs locally without internet dependencies—ideal for classrooms and exhibition halls.
 
-<hr>
+### 2. Guided Teaching Modes
+Built-in instructional routes automatically guide camera viewpoints alongside voice or text explanations covering architectural structure, spatial composition, and cultural context.
 
-##### Emphasis
+### 3. Immersive 3D Exploration
+Users can switch between first-person and third-person views across detailed garden environments featuring pavilions, bridges, water features, and foliage.
 
-Emphasis, aka italics, with *asterisks* or _underscores_.
+### 4. Multi-Scene Extensibility
+Designed with modular scene assets so additional garden styles and teaching modules can be added cleanly over time.
 
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
+### 5. Interactive Inspection
+Learners can click architectural elements inside the scene to inspect structural notes or trigger animated demonstrations.
 
-Combined emphasis with **asterisks and _underscores_**.
+## Technical Highlights
 
-Strikethrough uses two tildes. ~~Scratch this.~~
-
-<hr>
-
-##### Link
-[I'm an inline-style link](https://www.google.com)
-
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
-
-[I'm a reference-style link][Arbitrary case-insensitive reference text]
-
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
-
-[You can use numbers for reference-style link definitions][1]
-
-Or leave it empty and use the [link text itself].
-
-URLs and URLs in angle brackets will automatically get turned into links. 
-http://www.example.com or <http://www.example.com> and sometimes 
-example.com (but not on Github, for example).
-
-Some text to show that the reference links can follow later.
-
-[arbitrary case-insensitive reference text]: https://www.themefisher.com
-[1]: https://gethugothemes.com
-[link text itself]: https://www.getjekyllthemes.com
-
-<hr>
-
-##### Paragraph
-
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nihil enim maxime corporis cumque totam aliquid nam sint inventore optio modi neque laborum officiis necessitatibus, facilis placeat pariatur! Voluptatem, sed harum pariatur adipisci voluptates voluptatum cumque, porro sint minima similique magni perferendis fuga! Optio vel ipsum excepturi tempore reiciendis id quidem? Vel in, doloribus debitis nesciunt fugit sequi magnam accusantium modi neque quis, vitae velit, pariatur harum autem a! Velit impedit atque maiores animi possimus asperiores natus repellendus excepturi sint architecto eligendi non, omnis nihil. Facilis, doloremque illum. Fugit optio laborum minus debitis natus illo perspiciatis corporis voluptatum rerum laboriosam.
-
-<hr>
-
-##### Ordered List
-
-1. List item
-2. List item
-3. List item
-4. List item
-5. List item
-
-<hr>
-
-##### Unordered List
-
-* List item
-* List item
-* List item
-* List item
-* List item
-
-<hr>
-
-##### Code and Syntax Highlighting
-
-Inline `code` has `back-ticks around` it.
-
-```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
- 
-```python
-s = "Python syntax highlighting"
-print s
-```
-
-<hr>
-
-##### Blockquote
-
-> This is a blockquote example.
-
-<hr>
-
-##### Inline HTML
-
-You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
-
-<dl>
-  <dt>Definition list</dt>
-  <dd>Is something people use sometimes.</dd>
-
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
-</dl>
-
-
-<hr>
-
-{{< notice "note" >}}This is a simple note{{</ notice >}}
-
-{{< notice "tip" >}}This is a simple note{{</ notice >}}
-
-{{< notice "info" >}}This is a simple note{{</ notice >}}
-
-{{< notice "warning" >}}This is a simple note{{</ notice >}}
-
-<hr>
-
-##### Tables
-
-Colons can be used to align columns.
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-There must be at least 3 dashes separating each header cell.
-The outer pipes (|) are optional, and you don't need to make the 
-raw Markdown line up prettily. You can also use inline Markdown.
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-
-<hr>
-
-##### Image
-
-{{< image src="images/blog/post-6.jpg" caption="an image caption" alt="alter-text" height="425" width="860" position="center" command="fit" option="q100" class="img-fluid" title="image title" >}}
-
-
-<hr>
-
-##### Youtube video
-
-{{< youtube ResipmZmpDU >}}
+- **Unity 3D Rendering**: Smooth frame rates across dense architectural and botanical scenes.
+- **Physically Based Lighting**: Realistic daylight and spatial depth for architectural visualization.
+- **Offline Data Security**: Self-contained local execution suitable for university labs and public exhibitions.

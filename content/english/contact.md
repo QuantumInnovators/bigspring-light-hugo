@@ -1,16 +1,14 @@
 ---
 title: "Contact Us"
 subtitle: ""
-# meta description
-description: "This is meta description"
+description: "Contact Qivators for custom software development, web applications, enterprise systems, and embedded engineering."
 draft: false
 layout: "contact"
 ---
 
+#### Let's Discuss Your Project
+Whether you are scoping a new application, modernizing an enterprise workflow, or integrating embedded hardware, reach out and our engineering team will respond promptly.
 
-#### Why you should contact us!
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Velit recusandae voluptates doloremque veniam temporibus porro culpa ipsa, nisi soluta minima saepe laboriosam debitis nesciunt.
-
-* **Phone: +88 125 256 452** 
-* **Mail: info@bigspring.com**
-* **Address: 360 Main rd, Rio, Brazil**
+* **Email: qivators@proton.me**
+* **Phone: +86 187 8062 8016**
+* **Location: Chengdu, China (Serving Global Clients Remotely)**
