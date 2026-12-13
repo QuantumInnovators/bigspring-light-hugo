@@ -3,7 +3,7 @@ title: "Custom Software Development"
 date: 2024-03-21
 draft: false
 description: "Qivators provides end-to-end custom software development from discovery and system architecture to implementation, testing, deployment, and ongoing support."
-image: "images/service-1.png"
+image: "images/service-custom-software.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

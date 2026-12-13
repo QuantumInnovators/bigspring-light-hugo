@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="Embedded firmware, RTOS, fieldbus protocols and QEMU HIL architecture">
+  <defs>
+    <pattern id="dotGrid4" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardShadow4" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowTeal4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0AA8A7"/>
+    </marker>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="20" y="18" width="600" height="384" rx="18" fill="url(#dotGrid4)"/>
+
+  <!-- Top Header Badge -->
+  <rect x="42" y="34" width="224" height="26" rx="13" fill="#FFFFFF" stroke="#D8E2E8" stroke-width="1.2"/>
+  <circle cx="58" cy="47" r="4" fill="#0AA8A7"/>
+  <text x="70" y="51" class="mono" font-size="11" font-weight="600" fill="#1E2733">FIRMWARE-TO-CLOUD STACK</text>
+
+  <!-- Left: MCU / SoC Hardware IC Block -->
+  <g filter="url(#cardShadow4)">
+    <!-- IC Pins Top & Bottom -->
+    <g fill="#94A3B8">
+      <rect x="68" y="84" width="6" height="12" rx="1.5"/>
+      <rect x="86" y="84" width="6" height="12" rx="1.5"/>
+      <rect x="104" y="84" width="6" height="12" rx="1.5"/>
+      <rect x="122" y="84" width="6" height="12" rx="1.5"/>
+      <rect x="140" y="84" width="6" height="12" rx="1.5"/>
+      <rect x="158" y="84" width="6" height="12" rx="1.5"/>
+      <rect x="68" y="302" width="6" height="12" rx="1.5"/>
+      <rect x="86" y="302" width="6" height="12" rx="1.5"/>
+      <rect x="104" y="302" width="6" height="12" rx="1.5"/>
+      <rect x="122" y="302" width="6" height="12" rx="1.5"/>
+      <rect x="140" y="302" width="6" height="12" rx="1.5"/>
+      <rect x="158" y="302" width="6" height="12" rx="1.5"/>
+    </g>
+    <!-- Chip Package -->
+    <rect x="46" y="96" width="144" height="206" rx="14" fill="#1E2733" stroke="#376F92" stroke-width="1.8"/>
+    <circle cx="62" cy="112" r="3.5" fill="#0AA8A7"/>
+    <text x="118" y="128" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5EEAD4">ARM / RISC-V</text>
+    <text x="118" y="146" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FFFFFF">Target SoC</text>
+
+    <!-- Layered Stack inside Chip -->
+    <rect x="60" y="164" width="116" height="34" rx="7" fill="#2A3646" stroke="#376F92" stroke-width="1"/>
+    <text x="118" y="185" text-anchor="middle" class="mono" font-size="10.5" fill="#FFFFFF">App · Telemetry</text>
+
+    <rect x="60" y="206" width="116" height="34" rx="7" fill="#2A3646" stroke="#0AA8A7" stroke-width="1.2"/>
+    <text x="118" y="227" text-anchor="middle" class="mono" font-size="10.5" fill="#5EEAD4">FreeRTOS / Linux</text>
+
+    <rect x="60" y="248" width="116" height="34" rx="7" fill="#2A3646"/>
+    <text x="118" y="269" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">HAL · BSP Drivers</text>
+  </g>
+
+  <!-- PCB-style traces from Chip to Protocol Bus -->
+  <path d="M 190 144 L 244 144" fill="none" stroke="#0AA8A7" stroke-width="1.8" marker-end="url(#arrowTeal4)"/>
+  <path d="M 190 184 L 244 184" fill="none" stroke="#0AA8A7" stroke-width="1.8" marker-end="url(#arrowTeal4)"/>
+  <path d="M 190 224 L 244 224" fill="none" stroke="#376F92" stroke-width="1.8" marker-end="url(#arrowTeal4)"/>
+  <path d="M 190 264 L 244 264" fill="none" stroke="#376F92" stroke-width="1.8" marker-end="url(#arrowTeal4)"/>
+
+  <!-- Center: Protocol & Bus Layer -->
+  <g filter="url(#cardShadow4)">
+    <rect x="250" y="106" width="144" height="186" rx="12" fill="#FFFFFF" stroke="#D8E2E8" stroke-width="1.5"/>
+    <text x="322" y="128" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#64748B">FIELDBUS &amp; I/O</text>
+
+    <rect x="264" y="138" width="116" height="30" rx="7" fill="#E6F7F7"/>
+    <text x="322" y="157" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#087F7E">CAN / Modbus</text>
+
+    <rect x="264" y="176" width="116" height="30" rx="7" fill="#EDF4F8"/>
+    <text x="322" y="195" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#376F92">Ethernet / MQTT</text>
+
+    <rect x="264" y="214" width="116" height="30" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="322" y="233" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1E2733">BLE / Zigbee</text>
+
+    <rect x="264" y="252" width="116" height="30" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="322" y="271" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#475569">SPI / I2C / UART</text>
+  </g>
+
+  <!-- Traces from Protocol Bus to Verification & Cloud -->
+  <path d="M 394 156 C 420 156, 420 144, 444 144" fill="none" stroke="#0AA8A7" stroke-width="1.8" marker-end="url(#arrowTeal4)"/>
+  <path d="M 394 244 C 420 244, 420 256, 444 256" fill="none" stroke="#0AA8A7" stroke-width="1.8" marker-end="url(#arrowTeal4)"/>
+
+  <!-- Right Top: QEMU / HIL Verification -->
+  <g filter="url(#cardShadow4)">
+    <rect x="450" y="96" width="150" height="92" rx="12" fill="#FFFFFF" stroke="#376F92" stroke-width="1.5"/>
+    <rect x="464" y="110" width="84" height="18" rx="5" fill="#EDF4F8"/>
+    <text x="506" y="122.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#376F92">SIMULATION</text>
+    <text x="464" y="148" class="sans" font-size="13.5" font-weight="700" fill="#1E2733">QEMU + HIL</text>
+    <text x="464" y="166" class="mono" font-size="10" fill="#475569">Virtual SoC CI Tests</text>
+    <text x="464" y="179" class="mono" font-size="10" fill="#0AA8A7">Timing &amp; Fault Check</text>
+  </g>
+
+  <!-- Right Bottom: Edge Telemetry & OTA -->
+  <g filter="url(#cardShadow4)">
+    <rect x="450" y="208" width="150" height="92" rx="12" fill="#FFFFFF" stroke="#0AA8A7" stroke-width="1.5"/>
+    <rect x="464" y="222" width="84" height="18" rx="5" fill="#E6F7F7"/>
+    <text x="506" y="234.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#087F7E">FLEET OPS</text>
+    <text x="464" y="260" class="sans" font-size="13.5" font-weight="700" fill="#1E2733">Telemetry &amp; OTA</text>
+    <text x="464" y="278" class="mono" font-size="10" fill="#475569">Signed Firmware</text>
+    <text x="464" y="291" class="mono" font-size="10" fill="#475569">Remote Diagnostics</text>
+  </g>
+
+  <!-- Bottom Signal Waveform / Language Strip -->
+  <g filter="url(#cardShadow4)">
+    <rect x="46" y="336" width="554" height="46" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <!-- Crisp digital square wave icon -->
+    <path d="M 64 366 L 74 366 L 74 352 L 88 352 L 88 366 L 100 366 L 100 352 L 114 352 L 114 366 L 124 366" fill="none" stroke="#0AA8A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="140" y="363" class="mono" font-size="10.5" font-weight="600" fill="#1E2733">C / C++ · Rust · RT-Thread · OpenOCD · Deterministic Real-Time</text>
+  </g>
+</svg>

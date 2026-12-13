@@ -3,7 +3,7 @@ title: "定制软件开发"
 date: 2024-03-21
 draft: false
 description: "Qivators提供全方位的定制软件开发服务，从需求分析到系统设计、开发实施直至部署运维。"
-image: "images/service-1.png"
+image: "images/service-custom-software.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

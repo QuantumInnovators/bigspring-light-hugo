@@ -3,7 +3,7 @@ title: "企业管理系统解决方案"
 date: 2024-03-21
 draft: false
 description: "Qivators提供全面的企业管理系统解决方案，包括ERP、CRM、SCM、OA等系统的开发与集成，助力企业实现数字化转型。"
-image: "images/service-2.png"
+image: "images/service-enterprise-systems.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

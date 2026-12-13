@@ -3,7 +3,7 @@ title: "Web Applications & Portals"
 date: 2024-03-21
 draft: false
 description: "Qivators builds fast, responsive web applications, corporate portals, e-commerce systems, and custom CMS platforms."
-image: "images/service-1.png"
+image: "images/service-web-portals.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

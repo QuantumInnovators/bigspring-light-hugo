@@ -3,7 +3,7 @@ title: "Web应用与门户开发"
 date: 2024-03-21
 draft: false
 description: "Qivators提供专业的Web应用与门户网站开发服务，涵盖企业官网、电子商务平台、内容管理系统等。"
-image: "images/service-1.png"
+image: "images/service-web-portals.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

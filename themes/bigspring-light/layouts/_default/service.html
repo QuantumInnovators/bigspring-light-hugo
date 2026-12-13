@@ -106,7 +106,7 @@
                             <i class="{{ .icon }} text-primary me-3" style="font-size: 2rem;"></i>
                             <div>
                                 <h3 class="h5 mb-1">{{ .name | markdownify }}</h3>
-                                <p class="text-muted mb-0">预计时间：{{ .duration }}</p>
+                                <p class="text-muted mb-0">{{ if eq site.Language.Lang "zh" }}预计时间：{{ else }}Timeline: {{ end }}{{ .duration }}</p>
                             </div>
                         </div>
                         <p class="mb-0">{{ .content | markdownify }}</p>
@@ -136,7 +136,7 @@
                     <div class="card-body p-4">
                         <h3 class="h5 mb-3">{{ .title | markdownify }}</h3>
                         <p class="mb-4">{{ .content | markdownify }}</p>
-                        <h4 class="h6 mb-3">项目成果：</h4>
+                        <h4 class="h6 mb-3">{{ if eq site.Language.Lang "zh" }}项目成果：{{ else }}Outcomes:{{ end }}</h4>
                         <ul class="list-unstyled mb-0">
                             {{ range .results }}
                             <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>{{ . | markdownify }}</li>

@@ -3,7 +3,7 @@ title: "嵌入式应用开发"
 date: 2024-03-21
 draft: false
 description: "Qivators提供专业的嵌入式应用开发服务，涵盖工业控制、物联网设备、智能硬件等领域，助力客户实现产品智能化升级。"
-image: "images/service-3.png"
+image: "images/service-embedded-hardware.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

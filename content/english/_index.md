@@ -46,9 +46,7 @@ service:
   service_item:
     - title : "Custom Software Development"
       images:
-      - "images/service-1.png"
-      - "images/service-2.png"
-      - "images/service-3.png"
+      - "images/service-custom-software.svg"
       content : "End-to-end custom software engineering from requirements discovery and system architecture to implementation, deployment, and long-term maintenance. Our stack spans Go, Java, Python, Node.js, React, and Vue across enterprise applications, microservices, and cloud-native platforms."
       button:
         enable : true
@@ -57,7 +55,7 @@ service:
 
     - title : "Web Applications & Portals"
       images:
-      - "images/service-7.png"
+      - "images/service-web-portals.svg"
       content : "Responsive, high-performance web applications, corporate portals, e-commerce platforms, and content management systems. We combine modern frontend frameworks with secure backend APIs and intuitive user interfaces across desktop and mobile devices."
       button:
         enable : true
@@ -66,7 +64,7 @@ service:
 
     - title : "Enterprise Management Systems"
       images:
-      - "images/service-6.png"
+      - "images/service-enterprise-systems.svg"
       content : "Integrated ERP, CRM, SCM, and office automation platforms tailored to real operational workflows. We help organizations digitize core processes, connect existing systems, reduce manual overhead, and improve visibility across teams."
       button:
         enable : true
@@ -75,7 +73,7 @@ service:
 
     - title : "Embedded & Hardware Integration"
       images:
-      - "images/service-8.png"
+      - "images/service-embedded-hardware.svg"
       content : "Reliable embedded software engineering for industrial control, IoT devices, and smart hardware—from low-level drivers and RTOS/Embedded Linux firmware to cloud telemetry and device management platforms."
       button:
         enable : true

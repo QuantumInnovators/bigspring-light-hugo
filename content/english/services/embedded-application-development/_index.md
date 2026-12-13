@@ -3,7 +3,7 @@ title: "Embedded & Hardware Integration"
 date: 2024-03-21
 draft: false
 description: "Qivators provides embedded firmware and hardware-software integration across industrial control, IoT devices, RTOS, and Embedded Linux."
-image: "images/service-3.png"
+image: "images/service-embedded-hardware.svg"
 layout: "service"
 
 ####################### Service Overview ##########################

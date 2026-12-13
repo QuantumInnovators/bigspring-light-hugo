@@ -3,7 +3,7 @@ title: "Enterprise Management Systems"
 date: 2024-03-21
 draft: false
 description: "Qivators builds and integrates ERP, CRM, SCM, and internal operations systems to streamline workflows and unify enterprise data."
-image: "images/service-2.png"
+image: "images/service-enterprise-systems.svg"
 layout: "service"
 
 ####################### Service Overview ##########################
